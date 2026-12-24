@@ -1,72 +1,198 @@
-Required Notice: Copyright Luiz Dione Barbosa De-Melo (https://github.com/luizdione/Platform_TBP)
+===============================================================================
+  Platform_TBP — LICENÇA DE USO CIENTÍFICO / SCIENTIFIC USE LICENCE
 
-Resumo em português (não substitui o texto da licença abaixo): o Platform_TBP, plataforma de vigilância de
-Tristeza Parasitária Bovina, pode ser baixado e usado gratuitamente para fins NÃO comerciais (pesquisa, ensino,
-uso pessoal, instituições públicas e sem fins lucrativos). NÃO é permitido distribuir cópias, modificar ou criar
-obras derivadas, nem usar comercialmente. Programa de computador protegido pela Lei 9.609/98.
-Componentes de terceiros incluídos no repositório, como o Chart.js (static/js/chart.umd.min.js), mantêm as
-próprias licenças.
+  Parte 1 — Texto em português (prevalece em caso de divergência).
+  Part 2 — English courtesy translation (the Portuguese text prevails).
+===============================================================================
 
-Autor: Luiz Dione Barbosa De-Melo (De-Melo, L.D.B.), Instituto Federal de Educação, Ciência e Tecnologia do
-Rio de Janeiro (IFRJ), Brasil. ORCID 0000-0003-2445-9943. luiz.melo@ifrj.edu.br
-Para qualquer outro uso, fale com o autor.
+===============================================================================
+  PARTE 1 — PORTUGUÊS (texto que prevalece)
+===============================================================================
 
-# PolyForm Strict License 1.0.0
+LICENÇA DE USO CIENTÍFICO — Platform_TBP
+Versão 1.0, dezembro de 2026
 
-<https://polyformproject.org/licenses/strict/1.0.0>
+Copyright (c) 2026 Luiz Dione Barbosa De-Melo (De-Melo, L.D.B.)
+Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro (IFRJ), Brasil
+ORCID 0000-0003-2445-9943 · luiz.melo@ifrj.edu.br
+https://github.com/luizdione/Platform_TBP
 
-## Acceptance
+RESUMO (não substitui o texto abaixo)
+  • Uso científico e em ensino: livre e gratuito, sem pedir autorização.
+  • Citação: OBRIGATÓRIA em todo artigo ou trabalho que use a plataforma.
+  • Uso ou reprodução comercial: proibido.
+  • Redistribuir cópias, modificar ou criar obras derivadas: só com autorização escrita.
 
-In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+1. DEFINIÇÕES
+1.1. "Programa" é o Platform_TBP: o código-fonte deste repositório, a documentação e os
+     arquivos de configuração que o acompanham.
+1.2. "Autor" é Luiz Dione Barbosa De-Melo.
+1.3. "Uso científico" é o uso que gere, trate ou analise dados destinados a investigação
+     científica, sem fim comercial, inclusive em dissertação, tese, relatório de pesquisa,
+     pedido de financiamento, pré-print, artigo, resumo, pôster e apresentação em evento.
+1.4. "Uso em ensino" é o uso, sem fim comercial, em aulas, disciplinas, treinamentos,
+     oficinas e demonstrações, por instituições de ensino, seus docentes e estudantes.
+1.5. "Uso comercial" é o uso ou a reprodução que vise, direta ou indiretamente, vantagem
+     econômica, tal como venda, aluguel, sublicenciamento, serviço remunerado, consultoria,
+     análise para cliente, oferta como serviço (SaaS), inclusão do Programa ou de partes dele
+     em produto pago e uso em atividade empresarial.
 
-## Copyright License
+2. USOS PERMITIDOS
+2.1. O Autor concede licença não exclusiva, gratuita, mundial e intransferível para baixar,
+     instalar, executar e consultar o Programa exclusivamente em Uso científico e em Uso em
+     ensino, mantidos os avisos de autoria e esta licença.
+2.2. Esses usos não exigem autorização nem comunicação prévia ao Autor.
+2.3. Executar o Programa para conhecê-lo ou avaliá-lo, com vistas a esses usos, é permitido.
+2.4. Qualquer outro uso depende de autorização escrita do Autor.
 
-The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose, other than distributing the software or making changes or new works based on the software.
+3. CITAÇÃO OBRIGATÓRIA
+3.1. Todo artigo, pré-print, tese, dissertação, resumo, pôster, relatório ou outro trabalho
+     que use o Programa, ou resultados produzidos com ele, deve citá-lo conforme o arquivo
+     CITATION.cff deste repositório, com nome, versão utilizada, URL e DOI, quando houver.
+3.2. A citação deve constar da lista de referências. Se as normas da publicação não o
+     permitirem, deve constar da seção de métodos.
+3.3. A citação do Programa não substitui a das ferramentas e bases de dados de terceiros
+     efetivamente usadas na análise.
 
-## Patent License
+4. USO COMERCIAL
+4.1. O Uso comercial e a reprodução comercial são proibidos sob esta licença.
+4.2. Interessados devem procurar o Autor para negociar licença específica.
 
-The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+5. LIMITES GERAIS
+5.1. É vedado, sem autorização escrita do Autor: distribuir cópias do Programa, no todo ou
+     em parte; publicá-lo em outro repositório, registro ou loja de aplicativos; modificar,
+     adaptar, traduzir ou criar obra derivada; fazer engenharia reversa, salvo no que a lei
+     expressamente permitir; remover ou alterar avisos de autoria, de licença ou de
+     procedência.
+5.2. Instalar, configurar e executar o Programa no próprio ambiente, conforme a
+     documentação, não é modificação.
+5.3. Esta licença não cede a propriedade do Programa nem direitos de marca.
 
-## Noncommercial Purposes
+6. DADOS E RESULTADOS DO USUÁRIO
+6.1. Os dados de entrada e os resultados produzidos pertencem a quem os gerou.
 
-Any noncommercial purpose is a permitted purpose.
+7. COMPONENTES E DADOS DE TERCEIROS
+7.1. O Programa depende de, e pode incluir, componentes e dados de terceiros, cada um sob a
+     própria licença, que prevalece sobre esta quanto a eles. Isso inclui o Chart.js
+     (static/js/chart.umd.min.js).
 
-## Personal Uses
+8. GARANTIAS E RESPONSABILIDADE
+8.1. O PROGRAMA É FORNECIDO "COMO ESTÁ", SEM GARANTIA DE QUALQUER NATUREZA, EXPRESSA OU
+     IMPLÍCITA, INCLUÍDAS AS DE ADEQUAÇÃO A UM FIM ESPECÍFICO, DE EXATIDÃO DOS RESULTADOS E
+     DE NÃO VIOLAÇÃO DE DIREITOS.
+8.2. O Programa é ferramenta de apoio à pesquisa. A interpretação dos resultados e qualquer
+     decisão tomada a partir deles são de responsabilidade do usuário.
+8.3. NA MÁXIMA EXTENSÃO PERMITIDA EM LEI, O AUTOR NÃO RESPONDE POR DANOS DIRETOS, INDIRETOS,
+     INCIDENTAIS OU LUCROS CESSANTES DECORRENTES DO USO OU DA IMPOSSIBILIDADE DE USO DO
+     PROGRAMA.
 
-Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
+9. VIGÊNCIA
+9.1. Esta licença vigora enquanto o usuário a cumprir. O descumprimento, inclusive a falta de
+     citação ou o Uso comercial, a extingue de pleno direito, e o usuário deve cessar o uso e
+     apagar as cópias que detiver.
 
-## Noncommercial Organizations
+10. LEI APLICÁVEL
+10.1. O Programa é protegido pela Lei n. 9.609/98 e pela Lei n. 9.610/98. Aplica-se a lei
+      brasileira, e fica eleito o foro da Comarca do Rio de Janeiro, RJ, Brasil.
 
-Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.
+Contato para autorizações e para uso comercial: luiz.melo@ifrj.edu.br
 
-## Fair Use
+===============================================================================
+  PART 2 — ENGLISH (courtesy translation; the Portuguese text above prevails)
+===============================================================================
 
-You may have "fair use" rights for the software under the law. These terms do not limit them.
+SCIENTIFIC USE LICENCE — Platform_TBP
+Version 1.0, December 2026
 
-## No Other Rights
+SUMMARY (does not replace the terms below)
+  • Scientific use and use in teaching: free of charge, no permission needed.
+  • Citation: MANDATORY in every article or other work that uses the platform.
+  • Commercial use or commercial reproduction: not allowed.
+  • Redistribution, modification and derivative works: only with written authorization.
 
-These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
+1. DEFINITIONS
+1.1. "Program" means Platform_TBP: the source code in this repository, the documentation and the
+     configuration files that accompany it.
+1.2. "Author" means Luiz Dione Barbosa De-Melo.
+1.3. "Scientific use" means non-commercial use that generates, processes or analyses data
+     intended for scientific investigation, including in a dissertation, thesis, research
+     report, funding application, preprint, article, abstract, poster or conference
+     presentation.
+1.4. "Use in teaching" means non-commercial use in classes, courses, training, workshops and
+     demonstrations by educational institutions, their faculty and students.
+1.5. "Commercial use" means use or reproduction aimed, directly or indirectly, at economic
+     gain, such as sale, rental, sublicensing, paid services, consulting, analysis performed
+     for a client, offering as a service (SaaS), inclusion of the Program or parts of it in a
+     paid product, and use in business activity.
 
-## Patent Defense
+2. PERMITTED USES
+2.1. The Author grants a non-exclusive, royalty-free, worldwide, non-transferable licence to
+     download, install, run and read the Program exclusively for Scientific use and Use in
+     teaching, provided the authorship notices and this licence are kept.
+2.2. These uses require neither authorization from nor prior notice to the Author.
+2.3. Running the Program to learn about or evaluate it, with a view to those uses, is allowed.
+2.4. Any other use requires the Author's written authorization.
 
-If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+3. MANDATORY CITATION
+3.1. Every article, preprint, thesis, dissertation, abstract, poster, report or other work
+     that uses the Program, or results produced with it, must cite it as set out in the
+     CITATION.cff file in this repository, with its name, the version used, the URL and the
+     DOI, where there is one.
+3.2. The citation must appear in the reference list. If the publication's rules do not allow
+     it, it must appear in the methods section.
+3.3. Citing the Program does not replace citing the third-party tools and databases actually
+     used in the analysis.
 
-## Violations
+4. COMMERCIAL USE
+4.1. Commercial use and commercial reproduction are prohibited under this licence.
+4.2. Those interested should contact the Author to negotiate a specific licence.
 
-The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
+5. GENERAL LIMITS
+5.1. Without the Author's written authorization, it is prohibited to: distribute copies of the
+     Program, in whole or in part; publish it in another repository, registry or application
+     store; modify, adapt, translate or create derivative works; reverse engineer it, except as
+     the law expressly allows; or remove or alter notices of authorship, licence or provenance.
+5.2. Installing, configuring and running the Program in one's own environment, as documented,
+     is not modification.
+5.3. This licence transfers neither ownership of the Program nor any trademark rights.
 
-## No Liability
+6. USER DATA AND RESULTS
+6.1. Input data and the results produced belong to whoever generated them.
 
-***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***
+7. THIRD-PARTY COMPONENTS AND DATA
+7.1. The Program depends on, and may include, third-party components and data, each under its
+     own licence, which prevails over this one with respect to them. This includes Chart.js
+     (static/js/chart.umd.min.js).
 
-## Definitions
+8. WARRANTIES AND LIABILITY
+8.1. THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+     INCLUDING WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, OF ACCURACY OF RESULTS AND OF
+     NON-INFRINGEMENT.
+8.2. The Program is a research support tool. Interpreting the results, and any decision taken
+     from them, are the user's responsibility.
+8.3. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR DIRECT, INDIRECT OR
+     INCIDENTAL DAMAGES, OR FOR LOST PROFITS, ARISING FROM THE USE OR THE INABILITY TO USE THE
+     PROGRAM.
 
-The **licensor** is the individual or entity offering these terms, and the **software** is the software the licensor makes available under these terms.
+9. TERM
+9.1. This licence is in force for as long as the user complies with it. Breach, including
+     failure to cite or Commercial use, terminates it automatically, and the user must then
+     stop using the Program and delete any copies held.
 
-**You** refers to the individual or entity agreeing to these terms.
+10. GOVERNING LAW
+10.1. The Program is protected by Brazilian Law no. 9.609/98 and Law no. 9.610/98. Brazilian
+      law applies, and the courts of the Judicial District of Rio de Janeiro, RJ, Brazil, have
+      jurisdiction.
 
-**Your company** is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization.  **Control** means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
+For authorizations and for commercial use, contact: luiz.melo@ifrj.edu.br
 
-**Your licenses** are all the licenses granted to you for the software under these terms.
+===============================================================================
+NOTA SOBRE A LICENÇA ANTERIOR
+Até dezembro de 2026 este programa foi publicado sob a PolyForm Strict 1.0.0. A licença acima
+vale desta versão em diante e não retira direitos já concedidos sobre cópias anteriores.
 
-**Use** means anything you do with the software requiring one of your licenses.
+NOTE ON THE PREVIOUS LICENCE
+Until December 2026 this program was released under PolyForm Strict 1.0.0. The licence above
+applies from this version onwards and does not withdraw rights already granted over earlier
+copies.
+===============================================================================

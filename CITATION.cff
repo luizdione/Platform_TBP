@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Citation is mandatory in any work that uses this platform (see LICENSE). Please cite it as below."
+title: "Platform_TBP: surveillance platform for bovine tick fever (Tristeza Parasitária Bovina)"
+type: software
+authors:
+  - family-names: "De-Melo"
+    given-names: "Luiz Dione Barbosa"
+    orcid: "https://orcid.org/0000-0003-2445-9943"
+    email: "luiz.melo@ifrj.edu.br"
+    affiliation: >-
+      Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro (IFRJ),
+      Rio de Janeiro, Brazil
+repository-code: "https://github.com/luizdione/Platform_TBP"
+url: "https://github.com/luizdione/Platform_TBP"
+license-url: "https://github.com/luizdione/Platform_TBP/blob/main/LICENSE"
