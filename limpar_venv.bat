@@ -5,7 +5,7 @@ REM ============================================================
 echo Removendo .venv internos do projeto...
 echo.
 
-set PROJ=C:\Users\luizd\OneDrive\Data_Science\Projetos\HTML_LGM\public_html\aplicativos\diagnostico_tpb
+set PROJ=C:\Users\luizd\OneDrive\Data_Science\Projetos\Site_LGM\public_html\aplicativos\diagnostico_tpb
 
 if exist "%PROJ%\analise_python\.venv" (
     echo Removendo analise_python\.venv ...
